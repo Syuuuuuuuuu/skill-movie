@@ -1,0 +1,180 @@
+
+## Chat Response
+
+**Status:** completed
+
+**Response:**
+```json
+{
+  "everyday_dialogue_templates": [
+    {
+      "name": "10s_standard_2person_conversation",
+      "emotion": "neutral/casual",
+      "shot_count": 5,
+      "rhythm": "steady",
+      "shots": [
+        {
+          "shot_type": "MS (Medium Shot)",
+          "duration": "3s",
+          "purpose": "Establishing context and character proximity.",
+          "composition": "Two-shot showing both characters from waist up."
+        },
+        {
+          "shot_type": "OTS (Over-the-shoulder)",
+          "duration": "2s",
+          "purpose": "Focus on Speaker A's delivery.",
+          "composition": "Speaker B's shoulder in FG; Speaker A's face in focus."
+        },
+        {
+          "shot_type": "OTS (Over-the-shoulder)",
+          "duration": "2s",
+          "purpose": "Reverse shot for Speaker B's response.",
+          "composition": "Speaker A's shoulder in FG; Speaker B's face in focus."
+        },
+        {
+          "shot_type": "CU (Close-up)",
+          "duration": "1.5s",
+          "purpose": "Emphasize a specific point or internal reaction.",
+          "composition": "Focus on Speaker A's eyes and mouth."
+        },
+        {
+          "shot_type": "MCU (Medium Close-up)",
+          "duration": "1.5s",
+          "purpose": "Resolution/Listening shot.",
+          "composition": "Speaker B reacting to the point made in shot 4."
+        }
+      ],
+      "transition_type": "Cut",
+      "cu_vs_ms_rule": "Use MS for information exchange; use CU when the dialogue shifts from 'what' is being said to 'how' the character feels."
+    },
+    {
+      "name": "8s_2person_argument",
+      "emotion": "tense/angry",
+      "shot_count": 6,
+      "rhythm": "fast",
+      "shots": [
+        {
+          "shot_type": "MCU (Medium Close-up)",
+          "duration": "1.5s",
+          "purpose": "Initial accusation.",
+          "composition": "Character A centered, tight framing to increase pressure."
+        },
+        {
+          "shot_type": "MCU (Medium Close-up)",
+          "duration": "1s",
+          "purpose": "Quick rebuttal.",
+          "composition": "Character B, matching the eyeline of shot 1."
+        },
+        {
+          "shot_type": "CU (Close-up)",
+          "duration": "1s",
+          "purpose": "Escalation.",
+          "composition": "Character A, tighter than previous shot."
+        },
+        {
+          "shot_type": "ECU (Extreme Close-up)",
+          "duration": "1.5s",
+          "purpose": "Peak emotional impact (eyes/clenched teeth).",
+          "composition": "Focus on a single expressive feature."
+        },
+        {
+          "shot_type": "CU (Close-up)",
+          "duration": "1.5s",
+          "purpose": "Shock or silence.",
+          "composition": "Character B's stunned reaction."
+        },
+        {
+          "shot_type": "MS (Medium Shot)",
+          "duration": "1.5s",
+          "purpose": "Showing the physical distance/rift.",
+          "composition": "Characters shown at opposite ends of the frame."
+        }
+      ],
+      "transition_type": "Hard Cut",
+      "cu_vs_ms_rule": "Avoid wide shots. Keep the camera 'inside' the personal space of the characters to make the audience feel the heat of the argument."
+    },
+    {
+      "name": "12s_3person_group_chat",
+      "emotion": "social/informative",
+      "shot_count": 5,
+      "rhythm": "varied",
+      "shots": [
+        {
+          "shot_type": "WS (Wide Shot)",
+          "duration": "3s",
+          "purpose": "Master shot/Geography.",
+          "composition": "Establish the positions of all 3 characters (The 'Triangle')."
+        },
+        {
+          "shot_type": "MCU (Medium Close-up)",
+          "duration": "2s",
+          "purpose": "Person A speaks to the group.",
+          "composition": "Centered, slightly angled toward the others."
+        },
+        {
+          "shot_type": "OTS (Over-the-shoulder)",
+          "duration": "2.5s",
+          "purpose": "Person B reacts/responds to A.",
+          "composition": "Camera behind Person C, looking at Person B."
+        },
+        {
+          "shot_type": "MS (Medium Shot)",
+          "duration": "2s",
+          "purpose": "Two-shot reaction.",
+          "composition": "Person A and C reacting together to Person B's news."
+        },
+        {
+          "shot_type": "CU (Close-up)",
+          "duration": "2.5s",
+          "purpose": "Final punchline or transition.",
+          "composition": "Person C delivers the concluding thought."
+        }
+      ],
+      "transition_type": "Cut",
+      "cu_vs_ms_rule": "Use WS/Master shots to remind the audience of the group dynamic; use OTS to create 'sub-conversations' within the group."
+    },
+    {
+      "name": "15s_casual_walk_and_talk",
+      "emotion": "relaxed/dynamic",
+      "shot_count": 4,
+      "rhythm": "flowing",
+      "shots": [
+        {
+          "shot_type": "LS (Long Shot)",
+          "duration": "4s",
+          "purpose": "Establish movement and environment.",
+          "composition": "Tracking shot from behind or far side showing characters moving through BG."
+        },
+        {
+          "shot_type": "MS (Medium Shot)",
+          "duration": "4s",
+          "purpose": "Primary dialogue exchange.",
+          "composition": "Side profile 'Two-shot' tracking with characters at waist height."
+        },
+        {
+          "shot_type": "MCU (Medium Close-up)",
+          "duration": "4s",
+          "purpose": "Focus on facial expressions during movement.",
+          "composition": "Frontal tracking shot (characters walking toward camera)."
+        },
+        {
+          "shot_type": "MS (Medium Shot)",
+          "duration": "3s",
+          "purpose": "Conclusion/Stopping.",
+          "composition": "Characters stop walking and turn toward each other for a final beat."
+        }
+      ],
+      "transition_type": "Soft Dissolve or Cut",
+      "cu_vs_ms_rule": "Maintain MS for most of the walk to preserve the sense of motion. Use MCU only when the dialogue reaches a personal realization."
+    }
+  ],
+  "shot_reverse_shot_rules": {
+    "basic_pattern": "A-B-A-B pattern where the camera alternates between focusing on the speaker and the listener.",
+    "180_degree_rule": "The camera must stay on one side of an imaginary axis drawn between the two characters to maintain consistent left/right screen positions.",
+    "eyeline_matching": "The character in Shot A must look in a direction that suggests they are seeing the character in Shot B at the correct height/angle.",
+    "ots_placement_rules": "The shoulder/head in the foreground should occupy roughly 1/3 of the frame (Rule of Thirds) and should be slightly out of focus to draw attention to the speaker."
+  }
+}
+```
+
+**Usage:** 12003 tokens

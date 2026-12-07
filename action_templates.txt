@@ -1,0 +1,129 @@
+
+## Chat Response
+
+**Status:** completed
+
+**Response:**
+Based on the principles of the **Action Axis (动作轴线)** and **Deep Staging (纵深调度)** detailed in the provided text (which explores patterns for staging complex movement), here are the action scene templates formatted for your requirements.
+
+These templates apply the "A-Pattern" and "L-Pattern" logic shown in the images to high-intensity action sequences.
+
+```json
+{
+  "action_scene_templates": [
+    {
+      "template_id": "CHASE_01_DEEP_AXIS",
+      "type": "Chase Scene",
+      "duration_range": "8-12s",
+      "rhythm_shots_per_second": 0.75,
+      "description": "Utilizes Pattern A (Deep Staging) where the subject moves through the frame from background to foreground to emphasize speed and depth.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "type": "Extreme Wide (Establishing)",
+          "angle": "High Angle",
+          "movement": "Static",
+          "description": "Establish the 180-degree line as the runner enters background."
+        },
+        {
+          "shot": 2,
+          "type": "Full Shot (Tracking)",
+          "angle": "Low Angle",
+          "movement": "Lateral Tracking",
+          "description": "Follow the runner parallel to the action axis to emphasize velocity."
+        },
+        {
+          "shot": 3,
+          "type": "Medium Shot (Deep Staging)",
+          "angle": "Eye Level",
+          "movement": "Dolly Back",
+          "description": "Runner moves from far background to extreme foreground (Pattern A)."
+        },
+        {
+          "shot": 4,
+          "type": "Point of View (POV)",
+          "angle": "Eye Level",
+          "movement": "Handheld / Shaky",
+          "description": "Subjective view of obstacles approaching rapidly."
+        }
+      ]
+    },
+    {
+      "template_id": "FIGHT_01_MULTI_LEVEL",
+      "type": "Fight Scene",
+      "duration_range": "10-15s",
+      "rhythm_shots_per_second": 1.4,
+      "description": "Based on the 'Action Axis Experiment' (Image 10-9), using different vertical heights and crossing the axis for disorientation during combat.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "type": "Medium Two-Shot",
+          "angle": "Eye Level",
+          "movement": "Static",
+          "description": "Initial confrontation; establishes the line between combatants."
+        },
+        {
+          "shot": 2,
+          "type": "Close-Up (Impact)",
+          "angle": "Low Angle",
+          "movement": "Quick Pan",
+          "description": "Combatant A strikes; camera follows the force of the blow."
+        },
+        {
+          "shot": 3,
+          "type": "Reverse Over-the-Shoulder",
+          "angle": "High Angle",
+          "movement": "Handheld",
+          "description": "Combatant B on the ground/lower level; view from the railing (multi-level staging)."
+        },
+        {
+          "shot": 4,
+          "type": "Tight Detail",
+          "angle": "Dutch Tilt",
+          "movement": "Static",
+          "description": "Weapon or fist detail; fast cut to increase intensity."
+        },
+        {
+          "shot": 5,
+          "type": "Wide (The Line Cross)",
+          "angle": "Low Angle",
+          "movement": "Whip Pan",
+          "description": "Deliberately crossing the axis (as per Image 10-9) to show a reversal of power."
+        }
+      ]
+    },
+    {
+      "template_id": "BEAT_01_REACTION_STRIKE",
+      "type": "Quick Action Beat",
+      "duration_range": "5s",
+      "rhythm_shots_per_second": 2.0,
+      "description": "A rapid sequence based on Pattern L (Image 10-10) focusing on look-cuts and immediate physical response.",
+      "shot_sequence": [
+        {
+          "shot": 1,
+          "type": "Close-Up (Detection)",
+          "angle": "Eye Level",
+          "movement": "Snap Zoom",
+          "description": "Character hears/sees threat; head turn drives the cut."
+        },
+        {
+          "shot": 2,
+          "type": "Extreme Close-Up (The Action)",
+          "angle": "High Angle",
+          "movement": "Static",
+          "description": "The trigger pull or the knife draw; pure information shot."
+        },
+        {
+          "shot": 3,
+          "type": "Medium Shot (Result)",
+          "angle": "Low Angle",
+          "movement": "Handheld Jolt",
+          "description": "The impact or the escape; immediate reaction from the environment."
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Usage:** 11422 tokens

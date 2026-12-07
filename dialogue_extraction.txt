@@ -1,0 +1,126 @@
+
+## Chat Response
+
+**Status:** completed
+
+**Response:**
+```json
+{
+  "comic_director_templates": [
+    {
+      "scene_type": "5s_high_impact_revelation",
+      "description": "Based on Series B (p. 144). Flips the narrative order by showing the 'Answer' before the 'Question' to create immediate intrigue.",
+      "shot_sequence": [
+        {
+          "shot_number": 1,
+          "shot_type": "ECU/Insert",
+          "duration_seconds": 2.0,
+          "angle": "Low Angle",
+          "description": "The 'Answer' - A key object or weapon (e.g., the gun from Series B) established as the focal point.",
+          "transition": "Hard Cut"
+        },
+        {
+          "shot_number": 2,
+          "shot_type": "MS/CU",
+          "duration_seconds": 3.0,
+          "angle": "Eye Level",
+          "description": "The 'Question' - Character reaction or the person gazing at the object, providing context to the first shot.",
+          "transition": "None"
+        }
+      ]
+    },
+    {
+      "scene_type": "8s_action_match_dialogue",
+      "description": "Utilizes the 'Match on Action' principle (p. 148) to maintain kinetic flow during a brief verbal exchange.",
+      "shot_sequence": [
+        {
+          "shot_number": 1,
+          "shot_type": "MS",
+          "duration_seconds": 3.5,
+          "angle": "Eye Level",
+          "description": "Character A starts a physical movement (sitting, standing, or reaching) while delivering the first line.",
+          "transition": "Match on Action (Cut mid-movement)"
+        },
+        {
+          "shot_number": 2,
+          "shot_type": "CU",
+          "duration_seconds": 4.5,
+          "angle": "Slight High Angle",
+          "description": "Character A completes the movement in a tighter shot. Character B responds, focusing on facial micro-expressions.",
+          "transition": "None"
+        }
+      ]
+    },
+    {
+      "scene_type": "10s_suspenseful_clean_frame",
+      "description": "Implements the 'Clean Frame' transition (p. 149, Fig 7.4) to simulate time passage or environmental tension between dialogue beats.",
+      "shot_sequence": [
+        {
+          "shot_number": 1,
+          "shot_type": "MS",
+          "duration_seconds": 3.0,
+          "angle": "Eye Level",
+          "description": "Character A speaks and exits the frame entirely.",
+          "transition": "Clean Frame (Empty for 2s)"
+        },
+        {
+          "shot_number": 2,
+          "shot_type": "WS/Background",
+          "duration_seconds": 2.0,
+          "angle": "Wide",
+          "description": "Static environment shot. No characters present. Establishes the 'void' or tension mentioned in Section 7.12.",
+          "transition": "Cut"
+        },
+        {
+          "shot_number": 3,
+          "shot_type": "MS",
+          "duration_seconds": 5.0,
+          "angle": "Eye Level",
+          "description": "Character B enters the empty frame (entering at Shot A or B style, p. 149) and delivers the counter-dialogue.",
+          "transition": "None"
+        }
+      ]
+    },
+    {
+      "scene_type": "15s_multi_layered_investigation",
+      "description": "Based on Series D (p. 145). A dense information-gathering scene where visual clues stack to build a complex narrative question.",
+      "shot_sequence": [
+        {
+          "shot_number": 1,
+          "shot_type": "MS",
+          "duration_seconds": 4.0,
+          "angle": "Eye Level",
+          "description": "Character enters through a door. Dialogue introduces the primary mystery.",
+          "transition": "Cut"
+        },
+        {
+          "shot_number": 2,
+          "shot_type": "CU/Insert",
+          "duration_seconds": 3.0,
+          "angle": "Low Angle (Feet)",
+          "description": "Clue 1: A visual anomaly (e.g., ink on the floor) that contradicts the character's dialogue.",
+          "transition": "Cut"
+        },
+        {
+          "shot_number": 3,
+          "shot_type": "ECU/Insert",
+          "duration_seconds": 3.0,
+          "angle": "Top-Down (Hand)",
+          "description": "Clue 2: Physical detail (e.g., missing finger or torn paper) revealing character identity/status.",
+          "transition": "Cut"
+        },
+        {
+          "shot_number": 4,
+          "shot_type": "WS",
+          "duration_seconds": 5.0,
+          "angle": "Wide Angle",
+          "description": "The Reveal: Character is shown in relation to a surprising second character or object (the gun/woman pattern from p. 145).",
+          "transition": "None"
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Usage:** 13251 tokens

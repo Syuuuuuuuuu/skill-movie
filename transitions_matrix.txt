@@ -1,0 +1,53 @@
+
+## Chat Response
+
+**Status:** completed
+
+**Response:**
+Based on the "Continuity Style" principles established in the textbook from which these storyboards are taken (*Film Directing: Shot by Shot*), here is the Transition Techniques matrix:
+
+```json
+{
+  "transition_types": [
+    {
+      "name": "Cut (Ó²ÇÐ)",
+      "use_when": ["same scene", "fast rhythm", "continuous action", "dialogue"],
+      "avoid_when": ["significant time jump", "major location change", "changing mood drastically"],
+      "emotion": "neutral/intense",
+      "rhythm": "fast"
+    },
+    {
+      "name": "Dissolve (µþ»¯)",
+      "use_when": ["time passage", "thematic link between scenes", "softening a transition"],
+      "avoid_when": ["fast-paced action", "maintaining literal reality"],
+      "emotion": "lyrical/nostalgic/fluid",
+      "rhythm": "medium-slow"
+    },
+    {
+      "name": "Fade In/Out (µ­Èëµ­³ö)",
+      "use_when": ["beginning/end of a sequence", "long time jump", "change in consciousness"],
+      "avoid_when": ["standard shot-to-shot changes", "within a single continuous scene"],
+      "emotion": "finality/somber/ponderous",
+      "rhythm": "very slow"
+    },
+    {
+      "name": "Match Cut (Æ¥Åä¼ô¼­)",
+      "use_when": ["bridging two different times/places", "visual metaphor", "maintaining movement flow"],
+      "avoid_when": ["unrelated compositions", "when spatial clarity is prioritized over style"],
+      "emotion": "sophisticated/clever",
+      "rhythm": "variable"
+    }
+  ],
+  "180_degree_rule": "An imaginary line (axis) is drawn between characters; the camera must stay on one side of this line to ensure consistent left/right screen direction and spatial orientation.",
+  "axis_of_action": "The line established by the direction of a character's gaze or the path of their movement, dictating where the camera can be placed to maintain continuity.",
+  "decision_tree": {
+    "same_scene_fast": "cut",
+    "time_passage": "dissolve/fade",
+    "location_change": "fade out/in",
+    "emotional_link": "dissolve",
+    "graphic_similarity": "match cut"
+  }
+}
+```
+
+**Usage:** 12000 tokens
